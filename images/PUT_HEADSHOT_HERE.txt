@@ -1,0 +1,5 @@
+Save your headshot in this folder as headshot.jpg
+
+The home page loads images/headshot.jpg
+A portrait crop works best. Delete this file once the photo is here.
+If you use a PNG, name it headshot.png and change the img src in index.html.
